@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="Mycalander" onload="showDate()"></div>
+
+    <script>
+        function showDate() {
+            var d = new Date();
+            var date = d.getDate();
+            var month = d.getMonth() + 1;
+            var year = d.getFullYear();
+            var dayNum = d.getDay();
+            var today = "";
+
+            if (dayNum == 0) {
+                today = "Sunday";
+            } else if (dayNum == 1) {
+                today = "Monday";
+            } else if (dayNum == 2) {
+                today = "Tuesday";
+            } else if (dayNum == 3) {
+                today = "Wednesday";
+            } else if (dayNum == 4) {
+                today = "Thursday";
+            } else if (dayNum == 5) {
+                today = "Friday";
+            } else if (dayNum == 6) {
+                today = "Saturday";
+            }
+
+            var calander = "Date: " + date + "/" + month + "/" + year + " Day: " + today;
+            document.getElementById("Mycalander").innerText = calander;
+        }
+
+        showDate();
+    </script>
+</body>
+</html>
